@@ -52,9 +52,27 @@
         </div>
       </aside>
 
-      <main class="content" id="home">
-        <div class="mobile-spacer" aria-hidden="true"></div>
+      <header class="mobile-header">
+        <a class="brand" href="#home" aria-label="Kembali ke beranda">
+          <span class="brand-mark">IS</span>
+          <span><strong>itsuka</strong><small>shidouu</small></span>
+        </a>
+        <button
+          class="theme-toggle"
+          type="button"
+          aria-label="Aktifkan mode terang"
+        >
+          ☼
+        </button>
+      </header>
+      <nav class="mobile-nav" aria-label="Navigasi mobile">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+      </nav>
 
+      <main class="content" id="home">
         <section class="hero section-pad reveal">
           <div class="hero-avatar">
             <img id="hero-avatar" src="logo.png" alt="Profil GitHub" />

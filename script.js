@@ -64,7 +64,7 @@ const loadGithubProfile = async () => {
 };
 loadGithubProfile();
 const sections = document.querySelectorAll("main section[id]");
-const navLinks = document.querySelectorAll(".nav-links a");
+const navLinks = document.querySelectorAll(".nav-links a, .mobile-nav a");
 const observer = new IntersectionObserver(
   (entries) =>
     entries.forEach((entry) => {
